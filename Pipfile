@@ -1,0 +1,20 @@
+[[source]]
+name = "pypi"
+url = "https://pypi.org/simple"
+verify_ssl = true
+
+[dev-packages]
+pytest = "*"
+
+[packages]
+fastapi = "*"
+uvicorn = "*"
+requests = "*"
+numba = "*"
+orjson = "*"
+pydantic = "==1.10.26"
+hvac = "*"
+jwt = "*"
+python-jose = "*"
+[requires]
+python_version = "3.13"
